@@ -1,0 +1,179 @@
+/* 1. Global setup: include padding and border in every element's total width and height */
+* {
+  box-sizing: border-box;   
+}
+
+/* 2. Base typography and page colours */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #eaf0f5;
+  color: #222222;
+  margin: 0;
+}
+
+/* Shared heading colour */
+h1, h2, h3 {
+  color: #1e3a5f;
+}
+
+h1 {
+  font-size: 2.2rem;
+  margin: 0 0 8px;
+}
+
+h2 {
+  font-size: 1.5rem;
+  margin-top: 0;
+}
+
+h3 {
+  font-size: 1.1rem;
+}
+
+/* 3. Header and responsive navigation */
+header {
+  background-color: #1e3a5f;
+  color: #ffffff;
+  text-align: center;
+  padding: 24px 16px;
+}
+
+/* Keep the main heading readable against the dark header */
+header h1 {
+  color: #ffffff;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 4px;
+}
+
+/* Highlight navigation links on hover */
+nav a:hover {
+  background-color: #3a6ea5;
+}
+
+/* 4. Main layout and reusable card-style box model */
+main {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px 16px;
+}
+
+.card {
+  background-color: #ffffff;
+  border: 1px solid #d0d7de;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+/* Add visual emphasis when a card is hovered */
+.card:hover {
+  border-color: #3a6ea5;
+  box-shadow: 0 4px 12px rgba(30, 58, 95, 0.15);
+}
+
+/* Profile image displayed as a circular crop */
+.profile-photo {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+/* 5. Flexible multi-column layout */
+.flex-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.flex-item {
+  flex: 1 1 220px;
+}
+
+/* 6. Education table styling */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #b8c4d0;
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background-color: #1e3a5f;
+  color: #ffffff;
+}
+
+/* 7. Form labels, fields, focus state, and controls */
+.form-group > label {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.field {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #9aa7b4;
+  border-radius: 6px;
+  font: inherit;
+}
+
+/* Clearly indicate the active form field */
+.field:focus {
+  outline: none;
+  border-color: #3a6ea5;
+  background-color: #f0f6fc;
+  box-shadow: 0 0 0 3px rgba(58, 110, 165, 0.25);
+}
+
+textarea.field {
+  resize: vertical;
+}
+
+fieldset {
+  border: 1px solid #9aa7b4;
+  border-radius: 6px;
+  margin: 0 0 16px;
+}
+
+/* Submit button styling and hover effect */
+.send-btn {
+  background-color: #1e3a5f;
+  color: #ffffff;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 6px;
+  font: inherit;
+  cursor: pointer;
+}
+
+.send-btn:hover {
+  background-color: #3a6ea5;
+}
+
+/* Footer: end-of-page information */
+footer {
+  background-color: #d8e2f0;
+  text-align: center;
+  padding: 16px;
+}
+
+footer p {
+  margin: 0;
+}
